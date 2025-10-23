@@ -1,0 +1,1 @@
+print('Ashirbek I love you')
